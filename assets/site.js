@@ -6,6 +6,8 @@ const SCALE = { start: 6 * 60, end: 22 * 60 }; // the planner's 06:00 to 22:00 p
 const LAST_SLOT_BEFORE_CLOSE = 30;
 const TOAST_MS = 3500;
 const ONE_DAY_MS = 24 * 60 * 60 * 1000;
+// The smallest possible WebP picture, used only to ask the browser whether it can open one.
+const TINY_WEBP = 'data:image/webp;base64,UklGRiIAAABXRUJQVlA4IBYAAAAwAQCdASoBAAEADsD+JaQAA3AAAAAA';
 // Zimbabwe's public holidays to the end of 2027, with the Monday off when one falls on a Sunday.
 // The clinic has not confirmed its hours for them, so the board must not say it is open.
 const HOLIDAYS = [
@@ -109,7 +111,7 @@ function buildVisitDays(today) {
 function fillTimes() {
   const { open, close } = hoursFor(Number($('day').value));
   const previous = $('time').value;
-  $('time').replaceChildren();
+  $('time').textContent = '';
   for (let t = open; t <= close - LAST_SLOT_BEFORE_CLOSE; t += 30) $('time').add(new Option(clock(t), clock(t)));
   const stillOffered = [...$('time').options].some((o) => o.value === previous);
   $('time').value = stillOffered ? previous : '10:00';
@@ -128,6 +130,15 @@ function updateMessage() {
   // Visits start tomorrow, so today's weekday means a week from now.
   $('holiday-note').textContent = isHoliday(daysUntil(Number($('day').value)) || 7) ? `${DAY_NAMES[$('day').value]} is a public holiday, so the hours may be different.` : '';
   $('message').textContent = `Makadii.${intro} ${reason} on ${DAY_NAMES[$('day').value]} at ${$('time').value}. Does that time suit you? Tatenda.`;
+}
+
+// iPhones that stopped at iOS 12 or 13 cannot open WebP, so every photo has a JPG twin for them.
+function setUpPhotos() {
+  const test = new Image();
+  test.onerror = () => document.querySelectorAll('img[src$=".webp"]').forEach((photo) => {
+    photo.src = photo.src.replace('.webp', '.jpg');
+  });
+  test.src = TINY_WEBP;
 }
 
 function setUpDemoButtons() {
@@ -166,6 +177,7 @@ function setUpVisit(today) {
 const today = harareTime().day;
 showStatus();
 setInterval(showStatus, 30000);
+setUpPhotos();
 setUpDemoButtons();
 if ($('planner')) setUpPlanner(today);
 if ($('visit')) setUpVisit(today);
