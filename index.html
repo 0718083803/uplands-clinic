@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en-ZW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'">
+<title>Uplands Medical Clinic, Forbes Road: open to 7 every day (design concept)</title>
+<meta name="description" content="A design concept for Uplands Medical Clinic at 984 Forbes Road, Waterfalls, Harare. Not the official website.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Uplands Medical Clinic: open until 7, every day of the week">
+<meta property="og:description" content="A website design concept by Brandon Sande. Not the official website.">
+<meta property="og:url" content="https://0718083803.github.io/uplands-clinic/">
+<meta property="og:image" content="https://0718083803.github.io/uplands-clinic/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A clinic name board in a front garden: Open until 7, every day of the week">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#cfe8ee">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-sky="day">
+<a class="skip" href="#main">Skip to content</a>
+<aside class="concept" aria-label="About this page">Design concept by Brandon Sande. Not the official website.</aside>
+
+<header class="top">
+  <nav aria-label="Main">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="services.html">What we offer</a>
+    <a href="visit.html">Visit us</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="street" aria-labelledby="hero-title">
+    <div class="street__sun" aria-hidden="true"></div>
+    <svg class="street__trees" aria-hidden="true" viewBox="0 0 1440 260" preserveAspectRatio="xMidYMax slice"><path d="M0 260V150C40 96 110 92 150 128 176 70 262 58 306 112 340 84 396 88 418 130 470 118 498 148 512 172 610 176 690 180 780 176 800 120 862 96 912 122 936 58 1040 40 1090 98 1130 66 1200 74 1222 122 1270 88 1360 92 1382 138 1410 128 1430 138 1440 146V260Z"/></svg>
+    <div class="street__wall" aria-hidden="true"></div>
+    <div class="street__lawn" aria-hidden="true"></div>
+
+    <div class="sign">
+      <div class="sign__board">
+        <p class="sign__name">Uplands Medical Clinic</p>
+        <h1 id="hero-title">Open until&nbsp;7, every day of the week</h1>
+        <p class="sign__lead">For all primary health care, at 984 Forbes Road, Waterfalls.</p>
+        <p class="sign__status" id="open-status">Monday to Saturday from 8, Sunday from 9</p>
+        <p class="sign__note">Public holiday hours: <span class="tbc">[Clinic to confirm]</span></p>
+        <div class="actions">
+          <a class="btn btn--main" href="visit.html">Plan a visit</a>
+          <button class="btn btn--plain" type="button" data-demo="call">Call 071 214 7011</button>
+        </div>
+      </div>
+      <span class="sign__post sign__post--l" aria-hidden="true"></span>
+      <span class="sign__post sign__post--r" aria-hidden="true"></span>
+    </div>
+
+    <img class="shrub shrub--1" src="assets/shrub-gold.svg" alt="" width="200" height="130">
+    <img class="shrub shrub--2" src="assets/shrub-green.svg" alt="" width="200" height="130">
+    <img class="shrub shrub--3" src="assets/shrub-gold.svg" alt="" width="200" height="130">
+    <img class="shrub shrub--4" src="assets/shrub-green.svg" alt="" width="200" height="130">
+  </section>
+
+  <section class="make-it" id="make-it" aria-labelledby="make-it-title">
+    <div class="wrap make-it__grid">
+      <div class="make-it__ask">
+        <h2 id="make-it-title">Will I make it before 7?</h2>
+        <form id="planner" autocomplete="off" novalidate>
+          <fieldset class="days">
+            <legend>Which day?</legend>
+            <div class="days__row" id="days"></div>
+          </fieldset>
+          <div class="slide">
+            <label for="leave">I can leave at</label>
+            <output for="leave" id="leave-out">17:00</output>
+            <input type="range" id="leave" min="360" max="1200" step="15" value="1020">
+          </div>
+          <div class="slide">
+            <label for="travel">The trip takes</label>
+            <output for="travel" id="travel-out">30 minutes</output>
+            <input type="range" id="travel" min="0" max="120" step="5" value="30">
+          </div>
+        </form>
+      </div>
+      <div class="make-it__answer">
+        <p class="verdict" id="verdict" aria-live="polite">The gate closes at 19:00.</p>
+        <p class="verdict__detail" id="verdict-detail">Open Monday to Saturday 08:00 to 19:00, and Sunday 09:00 to 19:00.</p>
+        <div class="path" aria-hidden="true">
+          <div class="path__open" id="path-open"></div>
+          <div class="path__trip" id="path-trip"></div>
+          <div class="path__you" id="path-you"></div>
+        </div>
+        <div class="path__scale" aria-hidden="true"><span>06:00</span><span>10:00</span><span>14:00</span><span>18:00</span><span>22:00</span></div>
+      </div>
+    </div>
+    <div class="wrap">
+      <table class="week">
+        <caption>Opening hours</caption>
+        <tbody>
+          <tr><th scope="row">Monday to Saturday</th><td>8 am to 7 pm</td></tr>
+          <tr><th scope="row">Sunday</th><td>9 am to 7 pm</td></tr>
+          <tr><th scope="row">Public holidays</th><td><span class="tbc">[Clinic to confirm]</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="offer" aria-labelledby="offer-title">
+    <div class="wrap offer__grid">
+      <img class="window" src="assets/photos/check-up.webp" width="1200" height="800" alt="A blood pressure cuff being fitted on someone’s arm">
+      <div>
+        <h2 id="offer-title">Primary health care, close to home</h2>
+        <p class="offer__lead">Parking, the entrance and the toilet are all wheelchair-accessible.</p>
+        <a class="btn btn--main" href="services.html">See what we offer</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="notices" aria-labelledby="notices-title">
+    <div class="wrap">
+      <h2 id="notices-title">On the clinic noticeboard</h2>
+      <div class="board">
+        <figure class="note note--greeting">
+          <blockquote>“Happy Mothers day from all of us at Uplands Medical Clinic.”</blockquote>
+          <figcaption>From the clinic’s Facebook page, 10 May 2026</figcaption>
+        </figure>
+        <p class="note note--blank">[Next notice here: a health day, holiday hours or a greeting]</p>
+        <p class="note note--photo">[Your reception photo here]</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot__wall" aria-hidden="true"></div>
+  <div class="foot__lawn">
+    <div class="wrap">
+      <p class="foot__bye">See you before 7.</p>
+      <p>Uplands Medical Clinic, 984 Forbes Road, Waterfalls, Harare. +263 71 214 7011</p>
+      <p>Hours come from the clinic’s Google listing, checked on 25 December 2026.</p>
+      <p>Photos are free stock images from Unsplash. They do not show this clinic, its staff or its patients.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/site.js"></script>
+</body>
+</html>

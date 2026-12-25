@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en-ZW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'">
+<title>Visit us: Uplands Medical Clinic (design concept)</title>
+<meta name="description" content="Plan a visit to Uplands Medical Clinic and find it on Forbes Road. A design concept, not the official website.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Plan a visit: Uplands Medical Clinic">
+<meta property="og:description" content="A website design concept by Brandon Sande. Not the official website.">
+<meta property="og:url" content="https://0718083803.github.io/uplands-clinic/visit.html">
+<meta property="og:image" content="https://0718083803.github.io/uplands-clinic/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A clinic name board in a front garden: Open until 7, every day of the week">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#cfe8ee">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-sky="day">
+<a class="skip" href="#main">Skip to content</a>
+<aside class="concept" aria-label="About this page">Design concept by Brandon Sande. Not the official website.</aside>
+
+<header class="top">
+  <nav aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="services.html">What we offer</a>
+    <a href="visit.html" aria-current="page">Visit us</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="street street--short" aria-labelledby="page-title">
+    <div class="street__sun" aria-hidden="true"></div>
+    <div class="street__wall" aria-hidden="true"></div>
+    <div class="street__lawn" aria-hidden="true"></div>
+    <div class="sign">
+      <div class="sign__board">
+        <p class="sign__name">Uplands Medical Clinic</p>
+        <h1 id="page-title">Plan a visit</h1>
+        <p class="sign__lead">Tell us who is coming, then find us on Forbes Road.</p>
+        <p class="sign__status" id="open-status">Monday to Saturday from 8, Sunday from 9</p>
+      </div>
+      <span class="sign__post sign__post--l" aria-hidden="true"></span>
+      <span class="sign__post sign__post--r" aria-hidden="true"></span>
+    </div>
+    <img class="shrub shrub--1" src="assets/shrub-gold.svg" alt="" width="200" height="130">
+    <img class="shrub shrub--3" src="assets/shrub-gold.svg" alt="" width="200" height="130">
+  </section>
+
+  <section class="booking" id="booking" aria-labelledby="booking-title">
+    <div class="wrap booking__grid">
+      <form id="visit" autocomplete="off" class="visit" novalidate>
+        <h2 id="booking-title">Who is coming to the clinic?</h2>
+        <fieldset class="who">
+          <legend class="sr">Who is the visit for?</legend>
+          <label><input type="radio" name="who" value="me" checked><span class="who__card"><svg viewBox="0 0 60 70" aria-hidden="true"><circle cx="30" cy="17" r="10"/><path d="M13 66V46a17 17 0 0 1 34 0v20Z"/></svg><span>Just me</span></span></label>
+          <label><input type="radio" name="who" value="child"><span class="who__card"><svg viewBox="0 0 60 70" aria-hidden="true"><circle cx="21" cy="17" r="10"/><path d="M4 66V46a17 17 0 0 1 34 0v20Z"/><circle cx="48" cy="39" r="7"/><path class="two" d="M38 66V58a10 10 0 0 1 20 0v8Z"/></svg><span>My child</span></span></label>
+          <label><input type="radio" name="who" value="parent"><span class="who__card"><svg viewBox="0 0 60 70" aria-hidden="true"><circle cx="26" cy="17" r="10"/><path d="M9 66V46a17 17 0 0 1 34 0v20Z"/><path class="line" d="M52 66V38a5 5 0 0 0-9 0"/></svg><span>My parent</span></span></label>
+          <label><input type="radio" name="who" value="family"><span class="who__card"><svg viewBox="0 0 60 70" aria-hidden="true"><circle cx="17" cy="19" r="8"/><path d="M4 66V44a13 13 0 0 1 26 0v22Z"/><circle cx="43" cy="19" r="8"/><path d="M30 66V44a13 13 0 0 1 26 0v22Z"/><circle class="two" cx="30" cy="42" r="6"/><path class="two" d="M21 66v-7a9 9 0 0 1 18 0v7Z"/></svg><span>The family</span></span></label>
+        </fieldset>
+        <div class="fields">
+          <div><label for="name">First name <small>(optional)</small></label><input id="name" type="text" maxlength="30" autocomplete="off"></div>
+          <div><label for="day">Day</label><select id="day"></select></div>
+          <div><label for="time">Time</label><select id="time"></select></div>
+        </div>
+        <p class="hint hint--holiday" id="holiday-note" aria-live="polite"></p>
+        <p class="hint">Please keep symptoms out of the message. Talk about those with the clinic.</p>
+      </form>
+      <div class="chat">
+        <p class="chat__to">Your message to Uplands Medical Clinic</p>
+        <p class="chat__bubble" id="message">Makadii. I would like to visit Uplands Medical Clinic. Please tell me what time suits you. Tatenda.</p>
+        <button class="btn btn--send" type="button" data-demo="whatsapp">Send on WhatsApp</button>
+        <button class="btn btn--plain" type="button" data-demo="booking">Request a call back</button>
+        <p>WhatsApp number: <span class="tbc">[Clinic to confirm]</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="find" id="find-us" aria-labelledby="find-title">
+    <div class="wrap find__grid">
+      <div class="find__text">
+        <h2 id="find-title">On Forbes Road, near Woodlands Road</h2>
+        <p>Coming from the shops on Forbes Road, cross Woodlands Road and look for the name board on the lawn. <span class="tbc">[Clinic to confirm]</span></p>
+        <address>984 Forbes Road, Uplands<br>Waterfalls, Harare</address>
+        <dl>
+          <div><dt>Phone</dt><dd>+263 71 214 7011</dd></div>
+          <div><dt>Email</dt><dd>uplandsmedclin@gmail.com</dd></div>
+          <div><dt>Facebook</dt><dd>Uplands Medical Clinic</dd></div>
+        </dl>
+        <a class="btn btn--main" href="https://www.google.com/maps/search/?api=1&amp;query=Uplands+Medical+Clinic+984+Forbes+Road+Waterfalls+Harare" target="_blank" rel="noopener noreferrer">Get directions</a>
+      </div>
+      <svg class="map" viewBox="0 0 560 420" role="img" aria-label="Sketch map: the clinic is on Forbes Road, west of Woodlands Road. The shops are on the other side of Woodlands Road, before Matilda Road.">
+        <rect width="560" height="420" fill="#dfe9cf"/>
+        <g class="map__road"><path d="M-10 268 190 214 330 178 570 150"/><path d="M118-10 188 200 262 430"/><path d="M352 172 392 290 420 430"/></g>
+        <g class="map__minor"><path d="M212 292 372 244"/><path d="M-10 120 148 82"/><path d="M430 166 416 60 440-10"/></g>
+        <path d="M208 224 336 190 356 236 226 276Z" fill="#f0b429"/>
+        <g class="map__names"><text transform="translate(420 158) rotate(-7)">Forbes Rd</text><text transform="translate(128 52) rotate(71)">Woodlands Rd</text><text transform="translate(394 300) rotate(74)">Matilda Rd</text><text x="282" y="239" text-anchor="middle" class="map__shops">Shops</text></g>
+        <g transform="translate(96 214)"><path d="M0 26C-24-6-26-20-26-30a26 26 0 0 1 52 0C26-20 24-6 0 26Z" fill="#8f3524"/><circle cy="-30" r="10" fill="#fff"/></g>
+        <text class="map__here"><tspan x="22" y="318">Uplands</tspan><tspan x="22" dy="1.1em">Medical Clinic</tspan></text>
+        <text x="22" y="402" class="map__note">Sketch map, not to scale</text>
+      </svg>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot__wall" aria-hidden="true"></div>
+  <div class="foot__lawn">
+    <div class="wrap">
+      <p class="foot__bye">See you before 7.</p>
+      <p>Uplands Medical Clinic, 984 Forbes Road, Waterfalls, Harare. +263 71 214 7011</p>
+      <p>Hours come from the clinic’s Google listing, checked on 25 December 2026.</p>
+      <p>Photos are free stock images from Unsplash. They do not show this clinic, its staff or its patients.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/site.js"></script>
+</body>
+</html>
